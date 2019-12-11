@@ -12,13 +12,22 @@ Single-page HTML template layout to be loaded with products dynamically from a s
 At minimum, each product (Object) should include:
 
 id (a unique identifier - a sequential Number works great)
+
 name
+
 image (a url, relative to the root folder)
+
 description
+
 price
+
 quantity (in stock)
+
 category
+
 At least two other multi-valued criteria (for example, size, color, weight, etc)
+
+
 Functionality
 Minimum functionality should include:
 
